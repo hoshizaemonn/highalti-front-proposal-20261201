@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=1200"><title>広告フロント改善</title>
+<style>
+:root{--ink:#1d2433;--sub:#5b6475;--line:#d9dee7;--bg:#f6f8fb;--card:#fff;--blue:#1f5fbf;--blue-l:#e8f0fc;--org:#d9661a;--org-l:#fdf0e6;--grn:#1f8a5b;--grn-l:#e6f5ee;--red:#c23b3b;--red-l:#fbeaea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);width:1200px;padding:36px 40px 40px}
+h1{font-size:30px;letter-spacing:.02em}
+.lead{color:var(--sub);font-size:15px;margin-top:6px}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-top:20px}
+.sec h2{font-size:19px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-size:15px;align-items:center;justify-content:center}
+.concl{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.concl div{border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.6}
+.concl b{display:block;font-size:17px;margin-bottom:4px}
+.c1{background:var(--red-l)}.c2{background:var(--blue-l)}.c3{background:var(--grn-l)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bar{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.bar .t{font-size:14px;color:var(--sub)}
+.bar .v{font-size:26px;font-weight:700;margin-top:2px}
+.bar .v small{font-size:14px;font-weight:400;color:var(--sub)}
+.bad .v{color:var(--red)}.good .v{color:var(--grn)}
+.matrix{display:grid;grid-template-columns:150px 1fr 1fr;grid-template-rows:auto 1fr 1fr;gap:8px;font-size:14.5px;line-height:1.55}
+.mh{font-weight:700;text-align:center;padding:10px;border-radius:8px;background:#eef1f6}
+.ml{font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;border-radius:8px;background:#eef1f6}
+.cell{border-radius:10px;padding:12px 14px;border:1px solid var(--line)}
+.cell b{display:block;margin-bottom:3px}
+.big{background:var(--org-l);border:2px solid var(--org)}
+.tag{display:inline-block;font-size:12px;background:var(--org);color:#fff;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.flow{display:flex;align-items:stretch;gap:10px}
+.flow .f{flex:1;border-radius:10px;padding:14px;background:var(--blue-l);font-size:14.5px;line-height:1.55}
+.flow .f b{display:block;font-size:16px;margin-bottom:4px;color:var(--blue)}
+.arr{display:flex;align-items:center;font-size:26px;color:var(--sub)}
+.store{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px;font-size:14px}
+.store div{border:1px dashed #bfc6d2;border-radius:8px;padding:10px 12px;line-height:1.5}
+.note{font-size:13px;color:var(--sub);margin-top:10px;line-height:1.6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{border-radius:10px;padding:14px 16px;font-size:14.5px;line-height:1.65}
+.box b{font-size:16px}
+.concl div,.cell,.store div,.f,.box{text-wrap:pretty}
+</style></head><body>
+
+<h1>体験数を増やすには「広告の入口」を変える</h1>
+<p class="lead">ハイアルチ 広告フロント改善のご提案（2026年12月）</p>
+
+<div class="sec">
+<h2><span class="num">1</span>結論</h2>
+<div class="concl">
+<div class="c1"><b>フォームではない</b>体験数が伸びない主な理由は、予約フォーム<br>ではなく広告の入口（フロント）</div>
+<div class="c2"><b>予約は名前検索から</b>体験予約の多くは「ハイアルチ」の<br>名前検索から。広告から直接の予約は<br>去年から少ないまま</div>
+<div class="c3"><b>打ち手は3つ</b>① 見る人で出し分ける<br>② 体験のハードルを下げて見せる<br>③ 体験したときの良さを伝える</div>
+</div>
+</div>
+
+<div class="sec">
+<h2><span class="num">2</span>今の広告で起きていること</h2>
+<div class="nums">
+<div class="bar bad"><div class="t">ジュニア向けの広告</div><div class="v" style="font-size:20px">クリックは多いが、体験は少ない</div></div>
+<div class="bar good"><div class="t">4回チケットを前に出した広告</div><div class="v" style="font-size:20px">少ない費用で、体験が取れている</div></div>
+</div>
+<p class="note">クリックは取れているが「行ってみたい」材料が少ない。お得な入口を見せた広告だけが結果につながっている。<br>※具体的な数値は、別途お送りしたメッセージに記載しています。</p>
+</div>
+
+<div class="sec">
+<h2><span class="num">3</span>打ち手① 見る人で出し分ける（4パターン）</h2>
+<div class="matrix">
+<div></div><div class="mh">HYROXを知っている</div><div class="mh">HYROXを知らない</div>
+<div class="ml">ハイアルチを<br>知っている</div>
+<div class="cell"><b>両方知っている</b>大会に向けた低酸素トレーニング（ハイアルチ×HYROXの強み）</div>
+<div class="cell"><b>ハイアルチだけ</b>体験価格・返金保証で背中を押す／HYROXという新しい目標を紹介</div>
+<div class="ml">ハイアルチを<br>知らない</div>
+<div class="cell"><b>HYROXだけ</b>「HYROXのタイムを縮める低酸素トレーニング」</div>
+<div class="cell big"><b>どちらも知らない<span class="tag">一番多い</span></b>悩み（効率よく痩せたい・体力をつけたい）＋体験価格</div>
+</div>
+<div class="store">
+<div><b>＋ 店舗ごとにも分ける</b><br>先頭に「○○駅徒歩○分」。同じ型の動画を店舗の数だけ出す</div>
+<div><b>地域の客層に合わせる</b><br>例：東日本橋は主婦層が多い →<br>「効率よく痩せたい」を中心に</div>
+<div><b>参考：ハリナチュレ</b><br>「施術受けてみた」動画×店舗名で<br>約220本を配信中</div>
+</div>
+</div>
+
+<div class="sec">
+<h2><span class="num">4</span>打ち手② ハードルを下げる ／ 打ち手③ 良さを伝える</h2>
+<div class="flow">
+<div class="f"><b>悩み</b>「運動する時間がない」<br>「効率よく痩せたい」</div>
+<div class="arr">→</div>
+<div class="f"><b>価格・安心</b>体験3,300円<br>合わなければ全額返金</div>
+<div class="arr">→</div>
+<div class="f"><b>体感</b>たった30分・週1回から。<br>歩くだけでも終わった後に<br>気持ちいい</div>
+<div class="arr">→</div>
+<div class="f"><b>体験予約</b>店舗名＋駅からの近さで<br>「自分の近く」の話に</div>
+</div>
+<p class="note">参考：ピラティスK「体験0円」・LAVA「ホットヨガ体験0円」— 冒頭で悩みに触れ、すぐに体験の価格を出している。<br>体験無料・当日入会で入会金無料などの特典は、ハイアルチ様でご判断いただく部分です。</p>
+</div>
+
+<div class="sec">
+<h2><span class="num">5</span>ジュニア向け：実績と「通っている子」を見せる</h2>
+<div class="two">
+<div class="box" style="background:var(--blue-l)"><b>実績を見出しに</b><br>「中学生の1000mが平均6秒短縮」<br>城西大学駅伝部・櫛部監督が語る実績。体験時にタイムを測る</div>
+<div class="box" style="background:var(--grn-l)"><b>こんな子が通っています</b><br>実際に通っているお子さまの競技・タイムの変化を紹介（ご本人・保護者の許可があるもの）</div>
+</div>
+</div>
+
+</body></html>
