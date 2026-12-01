@@ -36,7 +36,22 @@ h1{font-size:30px;letter-spacing:.02em}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .box{border-radius:10px;padding:14px 16px;font-size:14.5px;line-height:1.65}
 .box b{font-size:16px}
-.concl div,.cell,.store div,.f,.box{text-wrap:pretty}
+.concl div,.cell,.store div,.f,.box,.support{text-wrap:pretty}
+
+.script{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sc{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sc h3{font-size:16px;padding:10px 14px;background:var(--blue);color:#fff}
+.sc.jr h3{background:var(--grn)}
+.row{display:grid;grid-template-columns:74px 1fr;border-top:1px solid var(--line);font-size:14.5px;line-height:1.55;height:84px}
+.row .tm{background:#eef1f6;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:13px;text-align:center}
+.row .tx{padding:9px 12px}
+.row .tx small{display:block;color:var(--sub);font-size:12px}
+.refs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;font-size:14px;line-height:1.6}
+.refs div{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.refs b{display:block;margin-bottom:4px}
+.refs a{color:var(--blue);text-decoration:underline;word-break:break-all}
+.support{margin-top:20px;border-radius:14px;padding:20px 24px;background:var(--org-l);border:2px solid var(--org);font-size:15.5px;line-height:1.7}
+.support b{font-size:18px;color:var(--org)}
 </style></head><body>
 
 <h1>体験数を増やすには「広告の入口」を変える</h1>
@@ -47,7 +62,7 @@ h1{font-size:30px;letter-spacing:.02em}
 <div class="concl">
 <div class="c1"><b>フォームではない</b>体験数が伸びない主な理由は、予約フォーム<br>ではなく広告の入口（フロント）</div>
 <div class="c2"><b>予約は名前検索から</b>体験予約の多くは「ハイアルチ」の<br>名前検索から。広告から直接の予約は<br>去年から少ないまま</div>
-<div class="c3"><b>打ち手は3つ</b>① 見る人で出し分ける<br>② 体験のハードルを下げて見せる<br>③ 体験したときの良さを伝える</div>
+<div class="c3"><b>打ち手は3つ</b>① 見る人で出し分ける<br>② 体験のハードルを下げて見せる<br>③ ハイアルチの良さを15秒で伝える</div>
 </div>
 </div>
 
@@ -66,20 +81,20 @@ h1{font-size:30px;letter-spacing:.02em}
 <div></div><div class="mh">HYROXを知っている</div><div class="mh">HYROXを知らない</div>
 <div class="ml">ハイアルチを<br>知っている</div>
 <div class="cell"><b>両方知っている</b>大会に向けた低酸素トレーニング（ハイアルチ×HYROXの強み）</div>
-<div class="cell"><b>ハイアルチだけ</b>体験価格・返金保証で背中を押す／HYROXという新しい目標を紹介</div>
+<div class="cell"><b>ハイアルチだけ</b>体験価格・返金保証で背中を押す<br>／HYROXという新しい目標を紹介</div>
 <div class="ml">ハイアルチを<br>知らない</div>
 <div class="cell"><b>HYROXだけ</b>「HYROXのタイムを縮める低酸素トレーニング」</div>
 <div class="cell big"><b>どちらも知らない<span class="tag">一番多い</span></b>悩み（効率よく痩せたい・体力をつけたい）＋体験価格</div>
 </div>
 <div class="store">
-<div><b>＋ 店舗ごとにも分ける</b><br>先頭に「○○駅徒歩○分」。同じ型の動画を店舗の数だけ出す</div>
+<div><b>＋ 店舗ごとにも分ける</b><br>先頭に「○○駅徒歩○分」。<br>同じ型の動画を店舗の数だけ出す</div>
 <div><b>地域の客層に合わせる</b><br>例：東日本橋は主婦層が多い →<br>「効率よく痩せたい」を中心に</div>
 <div><b>参考：ハリナチュレ</b><br>「施術受けてみた」動画×店舗名で<br>約220本を配信中</div>
 </div>
 </div>
 
 <div class="sec">
-<h2><span class="num">4</span>打ち手② ハードルを下げる ／ 打ち手③ 良さを伝える</h2>
+<h2><span class="num">4</span>打ち手② ハードルを下げる ／ 打ち手③ 良さを15秒で伝える</h2>
 <div class="flow">
 <div class="f"><b>悩み</b>「運動する時間がない」<br>「効率よく痩せたい」</div>
 <div class="arr">→</div>
@@ -96,8 +111,29 @@ h1{font-size:30px;letter-spacing:.02em}
 <h2><span class="num">5</span>ジュニア向け：実績と「通っている子」を見せる</h2>
 <div class="two">
 <div class="box" style="background:var(--blue-l)"><b>実績を見出しに</b><br>「中学生の1000mが平均6秒短縮」<br>城西大学駅伝部・櫛部監督が語る実績。体験時にタイムを測る</div>
-<div class="box" style="background:var(--grn-l)"><b>こんな子が通っています</b><br>実際に通っているお子さまの競技・タイムの変化を紹介（ご本人・保護者の許可があるもの）</div>
+<div class="box" style="background:var(--grn-l)"><b>こんな子が通っています</b><br>実際に通っているお子さまの競技・タイムの変化を紹介<br>（ご本人・保護者の許可があるもの）</div>
 </div>
 </div>
+
+
+<div class="sec">
+<h2><span class="num">6</span>15秒広告の台本（ハリナチュレ型：悩みで呼びかけ → 受けてみた様子で見せる）</h2>
+<div class="script">
+<div class="sc"><h3>大人向け（例：東日本橋）</h3><div class="row"><div class="tm">0〜2秒</div><div class="tx">「東日本橋駅 徒歩○分｜<br>効率よく痩せたい方へ」<small>店舗名と悩みで呼びかける</small></div></div><div class="row"><div class="tm">2〜5秒</div><div class="tx">「運動する時間がない」<br>「ジムは続かなかった」<small>悩みに共感</small></div></div><div class="row"><div class="tm">5〜9秒</div><div class="tx">「標高2500mの環境で、<br>たった30分歩くだけ」<small>30分で2時間分の効率</small></div></div><div class="row"><div class="tm">9〜12秒</div><div class="tx">受けてみた様子<br>「歩くだけなのに、終わった後は気持ちいい汗」<small>気圧は変わらないので安心</small></div></div><div class="row"><div class="tm">12〜15秒</div><div class="tx">「体験3,300円｜<br>合わなければ全額返金」<small>まずは体験予約へ</small></div></div></div>
+<div class="sc jr"><h3>ジュニア向け</h3><div class="row"><div class="tm">0〜2秒</div><div class="tx">「中学生の1000mが<br>平均6秒短縮」<small>実績から入る</small></div></div><div class="row"><div class="tm">2〜5秒</div><div class="tx">「持久走でいつも後ろの方」<br>「試合の後半でバテる」<small>親子の悩みに共感</small></div></div><div class="row"><div class="tm">5〜9秒</div><div class="tx">「標高2500mの低酸素環境で、<br>短い時間で持久力を鍛える」<small>解決方法</small></div></div><div class="row"><div class="tm">9〜12秒</div><div class="tx">「城西大学駅伝部<br>櫛部監督が語る実績」<small>＋実際に通っている子の様子</small></div></div><div class="row"><div class="tm">12〜15秒</div><div class="tx">「体験でタイムを測ります」<small>体験受付中</small></div></div></div>
+</div>
+</div>
+
+<div class="sec">
+<h2><span class="num">7</span>参考にした広告（Meta広告ライブラリ）</h2>
+<div class="refs">
+<div><b>店舗ごとの出し分け・受けてみた動画</b><a href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=JP&amp;is_targeted_country=false&amp;media_type=all&amp;q=%E3%83%8F%E3%83%AA%E3%83%8A%E3%83%81%E3%83%A5%E3%83%AC&amp;search_type=keyword_unordered&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions">ハリナチュレ（配信中の広告一覧）</a></div>
+<div><b>体験の価格を冒頭で見せる</b><a href="https://www.facebook.com/ads/library/?id=1001781962980732">ピラティスK「体験0円」</a><br><a href="https://www.facebook.com/ads/library/?id=1897105508327481">LAVA「ホットヨガ体験0円」</a><br><a href="https://www.facebook.com/ads/library/?id=1894478515257748">FEELCYCLE「1,100円で30日間」</a><br><a href="https://www.facebook.com/ads/library/?id=1144247928296572">Green Terrace（低酸素ジム）</a></div>
+<div><b>ジュニア：成長を数字で見せる</b><a href="https://www.facebook.com/ads/library/?id=963818886738955">Smart Dash「1.5ヶ月で足が速くなる」</a><br><a href="https://www.facebook.com/ads/library/?id=1860460121811145">アスリートリンク「50m計測」</a><br><a href="https://www.facebook.com/ads/library/?id=1673716090876338">ミラアス「体験入学2回が無料」</a></div>
+</div>
+<p class="note">※配信が終了すると、表示されない場合があります。</p>
+</div>
+
+<div class="support"><b>動画制作もサポートします</b><br>上記のような15秒動画を作りたい場合は、台本づくりから動画の制作・編集まで、お手伝いが可能です。<br>店舗ごとの出し分け用に、同じ型で複数本をまとめて作ることもできます。</div>
 
 </body></html>
